@@ -1,0 +1,25 @@
+name: Testes E2E (Cypress)
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  cypress-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Executar testes Cypress (headless)
+        uses: cypress-io/github-action@v6
+        with:
+          browser: chrome
+
+      - name: Salvar screenshots em caso de falha
+        uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: cypress-screenshots
+          path: cypress/screenshots

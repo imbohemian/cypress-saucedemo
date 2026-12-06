@@ -1,0 +1,16 @@
+{
+  "name": "cypress-saucedemo-qa",
+  "version": "1.0.0",
+  "description": "Automação de testes E2E do e-commerce Swag Labs (saucedemo.com) com Cypress + Mocha",
+  "scripts": {
+    "cy:open": "cypress open --e2e --browser chrome",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "test": "cypress run"
+  },
+  "keywords": ["cypress", "qa", "e2e", "saucedemo"],
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
