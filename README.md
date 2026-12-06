@@ -225,4 +225,4 @@ https://youtu.be/YMD1JN_eBUM
 
 ## 👤 Autor
 
-**Guilherme** (edite com seu nome completo e link do GitHub/LinkedIn) — Projeto desenvolvido como desafio de automação de testes (QA).
+**Guilherme Almeida Lima Miranda**— Projeto desenvolvido como desafio de automação de testes (QA).
