@@ -176,8 +176,8 @@ Usuários disponibilizados pela própria aplicação (senha `secret_sauce` para 
 
 ### 1. Clonar o repositório
 ```bash
-git clone https://github.com/<seu-usuario>/<nome-do-repositorio>.git
-cd <nome-do-repositorio>
+git clone https://github.com/imbohemian/cypress-saucedemo.git
+cd cypress-saucedemo
 ```
 
 ### 2. Instalar as dependências
