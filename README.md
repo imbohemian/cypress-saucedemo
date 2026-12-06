@@ -9,6 +9,7 @@ Projeto de automação de testes ponta a ponta (E2E) construído **puramente com
 | **Funcionalidades cobertas** | Login · Vitrine de produtos (ordenação) · Carrinho · Checkout |
 | **Total de testes** | 24 blocos `it` |
 | **Stack** | Node.js · Cypress 16 · Mocha (nativo do Cypress) · GitHub Actions |
+| **Vídeo de demonstração** | https://youtu.be/YMD1JN_eBUM |
 
 ---
 
@@ -213,6 +214,12 @@ Ao final, o Cypress exibe no terminal um resumo com a quantidade de testes aprov
 ## 🔁 Integração contínua (GitHub Actions)
 
 A cada `push` ou `pull request`, o workflow `.github/workflows/cypress.yml` instala as dependências e executa toda a suíte em modo headless no Chrome. O resultado fica visível na aba **Actions** do repositório.
+
+---
+
+## 🎬 Vídeo de demonstração
+
+https://youtu.be/YMD1JN_eBUM
 
 ---
 
